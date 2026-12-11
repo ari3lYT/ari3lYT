@@ -20,7 +20,7 @@ Elsewhere: Linux systems, self-hosting, analog synths, audio tooling, and whatev
 - **ChatGPT profile:** 19.25B tokens · 66-day streak
 - **Minecraft:** 2,571 h in Prism Launcher
 
-<sub>Local Codex task history and Prism Launcher playtime; ChatGPT account activity. Local counters updated 2026-12-10 while my PC is on.</sub>
+<sub>Local Codex task history and Prism Launcher playtime; ChatGPT account activity. Local counters updated 2026-12-11 while my PC is on.</sub>
 <!-- activity:end -->
 
 `FOSS first` · `own your tools` · `make weird things`
