@@ -16,8 +16,8 @@ Elsewhere: Linux systems, self-hosting, analog synths, audio tooling, and whatev
 <!-- activity:start -->
 ### Activity
 
-- **Codex:** 1,146 h of recorded agent runtime since April 2026
-- **ChatGPT profile:** 22.63B tokens · 76-day streak
+- **Codex:** 1,151 h of recorded agent runtime since April 2026
+- **ChatGPT profile:** 23.13B tokens · 77-day streak
 - **Minecraft:** 2,622 h in Prism Launcher
 
 <sub>Local Codex task history and Prism Launcher playtime; ChatGPT account activity. Local counters updated 2026-12-19 while my PC is on.</sub>
