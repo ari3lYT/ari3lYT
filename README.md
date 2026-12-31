@@ -16,11 +16,11 @@ Elsewhere: Linux systems, self-hosting, analog synths, audio tooling, and whatev
 <!-- activity:start -->
 ### Activity
 
-- **Codex:** 1,268 h of recorded agent runtime since April 2026
+- **Codex:** 1,269 h of recorded agent runtime since April 2026
 - **ChatGPT profile:** 29.86B tokens · 88-day streak
-- **Minecraft:** 2,776 h in Prism Launcher
+- **Minecraft:** 2,783 h in Prism Launcher
 
-<sub>Local Codex task history and Prism Launcher playtime; ChatGPT account activity. Local counters updated 2026-12-30 while my PC is on.</sub>
+<sub>Local Codex task history and Prism Launcher playtime; ChatGPT account activity. Local counters updated 2026-12-31 while my PC is on.</sub>
 <!-- activity:end -->
 
 `FOSS first` · `own your tools` · `make weird things`
